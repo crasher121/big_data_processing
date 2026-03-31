@@ -1,0 +1,24 @@
+# Конфигурация ETL Pipeline (PaySim Fraud Detection)
+
+source:
+  host: localhost
+  port: 5432
+  database: paysim
+  schema: public
+  table: transactions
+
+target:
+  host: localhost
+  port: 5432
+  database: paysim
+  schema: public
+  table: transactions_processed
+
+spark:
+  app_name: paysim-etl
+  master: "local[*]"
+
+hwm:
+  store_path: ./hwm_store
+  name: paysim_step_hwm
+  column: step

@@ -1,0 +1,10 @@
+onetl
+pyspark==3.5.3
+psycopg2-binary
+sqlalchemy
+pandas
+kagglehub
+pyyaml
+python-dotenv
+fastapi
+uvicorn

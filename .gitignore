@@ -1,0 +1,11 @@
+.env
+hwm_store/
+__pycache__/
+*.pyc
+output/
+data/
+.venv/
+venv/
+.idea/
+.vscode/
+*.egg-info/
